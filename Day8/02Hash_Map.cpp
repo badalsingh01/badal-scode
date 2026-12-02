@@ -1,5 +1,6 @@
 #include <iostream>
 using namespace std;
+//fix the issue in code
 
 class node {
 public:
@@ -115,7 +116,7 @@ public:
 
 int main() {
 
-	Hashmap<string, int> h;
+	Hashmap h;
 	h.insert("mango", 100);
 	h.insert("guava", 80);
 	h.insert("Papaya", 120);
